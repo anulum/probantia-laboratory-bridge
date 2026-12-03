@@ -1,0 +1,19 @@
+{
+  "creators": [
+    {
+      "affiliation": "ANULUM",
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "description": "Architecture-only repository validation tooling and design for a read-only bridge from a scientific discovery cycle to partner laboratories: requests, observation manifests, verdict references, typed unavailability and an action boundary. No connection or record schema is released.",
+  "keywords": [
+    "laboratory automation",
+    "self-driving laboratories",
+    "measurement provenance",
+    "evidence provenance"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "title": "Probantia Laboratory Bridge",
+  "upload_type": "software"
+}
