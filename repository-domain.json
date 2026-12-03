@@ -3,7 +3,7 @@
   "claims": [],
   "domain_runtime_dependencies": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "owner_group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
   "planned_owned_schema_ids": [
     "probantia_laboratory_bridge.laboratory_request.v1",
@@ -12,6 +12,7 @@
     "probantia_laboratory_bridge.unavailability_record.v1",
     "probantia_laboratory_bridge.action_boundary.v1"
   ],
+  "public_remote": "https://github.com/anulum/probantia-laboratory-bridge",
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-LABORATORY-BRIDGE",
   "tooling_python": {
