@@ -20,6 +20,7 @@ PROBANTIA-LABORATORY-BRIDGE — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/probantia-laboratory-bridge)](https://api.reuse.software/info/github.com/anulum/probantia-laboratory-bridge)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17494/badge)](https://www.bestpractices.dev/projects/17494)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/probantia-laboratory-bridge/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/probantia-laboratory-bridge)
 
 Probantia Laboratory Bridge is being built to turn simulator loops into laboratory loops without owning a laboratory: requests go out to a partner's own workflow engine, and observation manifests, verdict references and receipts come back, read-only. It covers:
 
