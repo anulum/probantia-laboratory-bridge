@@ -2,11 +2,11 @@
   "capabilities": [],
   "claims": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "public_repository",
+  "lifecycle": "release_or_deployment",
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-LABORATORY-BRIDGE",
   "source_metadata": {
     "path": "repository-domain.json",
-    "sha256": "609c405b7365fb5d403c729614adc1f4568b2c5188f75eccbad0ec5a6ff0afb9"
+    "sha256": "6ed87c99e5d4e665483518803e20b243ab81ce4fdd5aeaaaaa06a3b49f621ae6"
   }
 }
