@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "argv": [
+        "probantia-laboratory-bridge",
+        "describe"
+      ],
+      "exit": 0,
+      "files": {},
+      "name": "describe",
+      "report": {
+        "capabilities": [],
+        "claims": [],
+        "evidence_maturity": "architecture_only",
+        "repository": "PROBANTIA-LABORATORY-BRIDGE",
+        "status": "described"
+      }
+    },
+    {
+      "argv": [
+        "probantia-laboratory-bridge",
+        "describe",
+        "now"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "describe-extra-argument",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    },
+    {
+      "argv": [
+        "probantia-laboratory-bridge",
+        "admit"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "unknown-group",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    },
+    {
+      "argv": [
+        "probantia-laboratory-bridge"
+      ],
+      "exit": 4,
+      "files": {},
+      "name": "no-group",
+      "report": {
+        "code": "invalid_arguments",
+        "status": "invalid_invocation"
+      }
+    }
+  ]
+}
