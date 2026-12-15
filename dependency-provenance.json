@@ -3734,7 +3734,7 @@
       "zizmor"
     ],
     "file_sha256": {
-      ".github/dependabot.yml": "bb300dfec8b3f01f9316920f0fdecebb3a78617ca0df7bbfbab71cdaa117be6b",
+      ".github/dependabot.yml": "bc08119f28fa5a37ec8e3bd90339e18c826870d2977a8384599fe5f19fb92e54",
       ".github/workflows/ci.yml": "97fa59cab2559437602149a0c9bd6c43ab3a4c4151a4a142fa940f14f62281a9",
       ".github/workflows/codeql.yml": "3074aeca5d00ed1e1058665ccc6d27af7f789d2589dee99b4b806ec9ed60c635",
       ".github/workflows/docs.yml": "d9aea6fa4553f0900f69a296b8df9038ce6197f7b3f0d06d193af8dc39fd7feb",
