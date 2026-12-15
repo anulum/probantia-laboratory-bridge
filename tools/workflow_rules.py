@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_repository_metadata import LIFECYCLE, SCOPE
 
-PROVENANCE_SHA256 = "4280681f6a3fb3f89cfad4472bd3dda01cc64f31d6826e0512e71523b7842040"
+PROVENANCE_SHA256 = "3c159b52e9d3d95394fcec6e2e23e0c818d34f201d408e2545078e5d25f878d6"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -148,7 +148,7 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         ("uses", "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934"),
         ("uses", "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934"),
     ],
-    "docs.yml": [*BASE_OPERATIONS, ("run", "make docs")],
+    "docs.yml": [*BASE_OPERATIONS, ("run", "make docs"), ("run", "make accessibility")],
     "link-check.yml": [*BASE_OPERATIONS, ("run", "make link-check")],
     "pre-commit.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make hook-check")],
     "sbom.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make sbom")],
@@ -864,7 +864,7 @@ def check_job_policy(name: str, job: object) -> list[WorkflowIssue]:
         reasons.append(WorkflowIssue(name, "operation_sequence_not_selected"))
     required = {
         "pre-commit.yml": {"make hook-check", "make native-tools"},
-        "docs.yml": {"make docs"},
+        "docs.yml": {"make docs", "make accessibility"},
         "link-check.yml": {"make link-check"},
         "security-audit.yml": {"make source-audit", "make native-tools"},
         "sbom.yml": {"make sbom", "make native-tools"},
