@@ -17,6 +17,7 @@ Closing the loop with real laboratories brings physical risk and other owners' a
 ## Decision
 
 **What Probantia Laboratory Bridge owns:**
+
 - laboratory request;
 - observation manifest;
 - verdict reference;
@@ -41,6 +42,7 @@ Closing the loop with real laboratories brings physical risk and other owners' a
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Physical action stays with the facility owner, person-in-role.
 - A partner connection is a separate authorisation with its own agreement.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

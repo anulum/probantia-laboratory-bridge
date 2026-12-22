@@ -22,8 +22,8 @@ from functools import partial
 from pathlib import Path
 from typing import BinaryIO, TextIO, cast
 
-PROVENANCE_SHA256 = "29edfd90307ce44475b83bec275e7d266e8f6c499bcd91caa97201056ae5da80"
-RECEIPT_SIZE = 4055
+PROVENANCE_SHA256 = "f05b19c0f1150518390624412bddcdb75cb171d30533cee2671a43dcbefd7667"
+RECEIPT_SIZE = 5474
 TOOL_FILES: tuple[tuple[str, str, int, str, str, int, str], ...] = (
     (
         "actionlint",
@@ -42,6 +42,15 @@ TOOL_FILES: tuple[tuple[str, str, int, str, str, int, str], ...] = (
         "LICENSE",
         21958840,
         "88f91962aa2f93ac6ab281d553b9e125f5197bbbce38f9f2437f7299c32e5509",
+    ),
+    (
+        "vale",
+        "vale_3.32.0_Linux_64-bit.tar.gz",
+        14869175,
+        "2ef171fe912ba94b3d0c41460920140484704c78d5fcb21207b7279938124252",
+        "LICENSE",
+        35078304,
+        "a7a624e4d1716d83530ebfedc1e954730be3c3ab3505f52258a0d18a6acf3b59",
     ),
 )
 #: Tools released as a bare executable, with the licence fetched from the release commit: the tool, the executable's
@@ -203,6 +212,7 @@ def bootstrap_native_tools(root: Path, *, install: bool = False) -> NativeToolRe
     licences = {
         "actionlint": (1067, "03a26b06d224380a02bf100e05fff3b2dfc71b14d4e2fa685ec9963a87563c22"),
         "gitleaks": (1069, "e3884b252b3bfc045e55be43a34d1e80da070bc6f804ac95bf4660e97d62ebc6"),
+        "vale": (1068, "29a16197c8d01cafcacbd9c1774b66b28d7c0f15a6aceed88e4e8068ea398470"),
     }
     for tool, archive, archive_size, archive_sha, licence, binary_size, binary_sha in TOOL_FILES:
         targets = (

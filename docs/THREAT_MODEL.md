@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - observation manifests;
 - verdict references and receipts;
 - facility responses.
 
 They grant no authority to:
+
 - actuate equipment;
 - accept a measurement without its calibration reference;
 - treat a simulated value as measured.

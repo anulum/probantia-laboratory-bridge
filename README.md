@@ -38,6 +38,7 @@ Probantia Laboratory Bridge is part of the **Scientific Discovery and Experiment
 There is no request, receive or actuate command, no registered record format, and no laboratory connection, manifest or physical action.
 
 **What does not exist yet:**
+
 - a laboratory request or observation manifest;
 - a verdict reference or unavailability record;
 - an action boundary implementation;
@@ -68,6 +69,7 @@ There is no request, receive or actuate command, no registered record format, an
 **Downstream:** Probantia sends it requests and receives its manifests as data.
 
 **Explicit non-claims and operating boundaries:**
+
 - The bridge never actuates a physical system; the facility owner acts person-in-role.
 - Measured and simulated origin are kept apart in every record.
 - Operator authorisations and raw shots stay at the facility.
@@ -76,6 +78,7 @@ There is no request, receive or actuate command, no registered record format, an
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -98,6 +101,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). Each release is archived on Zenodo. The DOI badge links the concept DOI, which always resolves to the newest archived release.
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a public CI status;
 - a laboratory connection, a received observation or any physical action.
@@ -123,6 +127,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

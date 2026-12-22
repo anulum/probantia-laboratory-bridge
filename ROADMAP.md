@@ -13,6 +13,7 @@ PROBANTIA-LABORATORY-BRIDGE — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ PROBANTIA-LABORATORY-BRIDGE — repository foundation
 3. **The action boundary,** before any partner connection.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - any partner agreement and any physical step;
 - public activation and release.
 
