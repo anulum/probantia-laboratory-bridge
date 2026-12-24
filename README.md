@@ -34,7 +34,7 @@ Probantia Laboratory Bridge is being built to turn simulator loops into laborato
 
 Probantia Laboratory Bridge is part of the **Scientific Discovery and Experimentation** group (SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION). The [group and project map](https://github.com/anulum/probantia/blob/main/docs/ecosystem.md) shows the group's seven repositories, their dependencies and where this repository sits.
 
-**What this checkout holds:** repository validation tooling and documentation only. Full foundation qualification is in progress.
+**What this checkout holds:** the package `probantia-laboratory-bridge`, which prints the declared design and implements none of it, with the repository's validation tooling and documentation. Full foundation qualification is in progress.
 
 There is no request, receive or actuate command, no registered record format, and no laboratory connection, manifest or physical action.
 
@@ -104,7 +104,6 @@ Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting
 **Not claimed:**
 
 - a hosted service or released package;
-- a public CI status;
 - a laboratory connection, a received observation or any physical action.
 
 ## Licence
