@@ -18,7 +18,7 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "01ab0b7903d0770df6c846ccffcc65d9c54a078c72a9ccdf0c5df9c86f5f85b8",
+    "mkdocs.yml": "1c7837398f910be82172c683cedff96ce489b2d914d4ba11790c0e3ba9def373",
     "tools/documentation_hooks.py": "f55abbc7dab881311857e94b7b2877ee934ec73ea998400f30db734413f48a5b",
     "CITATION.cff": "1aad6fafd6300e83b3c24778ec2d5ee1d154ef9550a77b48f2cf1f11328a8975",
     ".zenodo.json": "56abad2991650978cb2954c9b33008747044183643a54b0ee051cbd48e788ee4",
@@ -70,6 +70,8 @@ API_MODULES = frozenset(
         "check_workflow_policy",
         "workflow_rules",
         "site_workflow_rules",
+        "scheduled_workflow_rules",
+        "measure",
         "workflow_yaml",
         "check_documentation",
         "check_accessibility",
@@ -93,6 +95,8 @@ API_MODULES = frozenset(
         "probantia_laboratory_bridge.command",
     }
 )
+#: Documented modules that live in ``benchmarks``; every other bare name is a tool.
+BENCHMARK_MODULES = frozenset({"measure"})
 #: The path of the published site on its host; the renderer starts root-relative links with it.
 SITE_PATH = "/probantia-laboratory-bridge/"
 PRIVATE_PARTS = frozenset({"internal", ".coordination", "agentic-shared", "agentic_project_memory"})
