@@ -142,13 +142,13 @@
       "additionalProperties": false,
       "properties": {
         "actual_version": {
-          "const": "3.13.16"
+          "const": "3.13.18"
         },
         "design_baseline": {
           "const": "3.13"
         },
         "development_lock_sha256": {
-          "const": "6a37a29c8047682fa726bae60ad39c2b2c4dc9ece5f63374b26898677f77a07b"
+          "const": "64d05659ed5e4fee1c25a800878dfb45d62ea5ab3e1d885f46a920a76106bf2c"
         },
         "supported_range": {
           "const": ">=3.13.16,<3.14"

@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "PROBANTIA-LABORATORY-BRIDGE",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "6a37a29c8047682fa726bae60ad39c2b2c4dc9ece5f63374b26898677f77a07b",
+    "development_lock_sha256": "64d05659ed5e4fee1c25a800878dfb45d62ea5ab3e1d885f46a920a76106bf2c",
     "supported_range": ">=3.13.16,<3.14"
   }
 }
