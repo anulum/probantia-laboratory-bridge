@@ -1,0 +1,24 @@
+# Probantia Laboratory Bridge
+
+> Architecture and repository foundation for a read-only bridge from the discovery cycle to partner laboratories
+
+## Documentation
+
+- [Overview](./)
+- [Architecture](ARCHITECTURE/)
+- [Validation tooling](validation-tooling/)
+- [Command reference](api/command/)
+- [Describe reference](api/describe/)
+- [Tutorial](tutorials/first-report/)
+- [Package description](package/)
+- [Data and authority boundaries](THREAT_MODEL/)
+- [Repository boundary](adr/0001-repository-boundary/)
+- Contribution and support
+  - [Contributing](CONTRIBUTING/)
+  - [Contributor conduct](CODE_OF_CONDUCT/)
+  - [Governance](GOVERNANCE/)
+  - [Maintainers](MAINTAINERS/)
+  - [Contributors](CONTRIBUTORS/)
+  - [Support](SUPPORT/)
+  - [Reporting a concern](SECURITY/)
+  - [Validation scope](VALIDATION/)
