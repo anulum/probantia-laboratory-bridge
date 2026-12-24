@@ -10,7 +10,7 @@ PROBANTIA-LABORATORY-BRIDGE — repository foundation
 
 # Probantia Laboratory Bridge
 
-Probantia Laboratory Bridge is being built to turn simulator loops into laboratory loops without owning a laboratory: requests out to partners' own workflow engines, read-only evidence back. Its current executable surface is repository validation tooling. It has no request, receive or actuate command, no registered record format and no laboratory connection.
+Probantia Laboratory Bridge is being built to turn simulator loops into laboratory loops without owning a laboratory: requests out to partners' own workflow engines, read-only evidence back. Its current executable surface is the package `probantia-laboratory-bridge`, whose command prints the declared design, and repository validation tooling. It has no request, receive or actuate command, no registered record format and no laboratory connection.
 
 The bridge never actuates a physical system, and a missing observation is a typed record, never a silent gap.
 

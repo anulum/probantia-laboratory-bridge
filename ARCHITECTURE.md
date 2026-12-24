@@ -14,6 +14,7 @@ PROBANTIA-LABORATORY-BRIDGE — repository foundation
 
 The checkout contains:
 
+- the package `probantia-laboratory-bridge`, whose command prints the declared design;
 - repository validation tooling;
 - dedicated tests;
 - workflow definitions;
