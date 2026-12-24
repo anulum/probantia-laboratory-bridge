@@ -19,7 +19,7 @@
   "name": "Probantia Laboratory Bridge",
   "programmingLanguage": "Python",
   "runtimePlatform": "Python >=3.13.16,<3.14",
-  "softwareHelp": "https://github.com/anulum/probantia-laboratory-bridge/tree/main/docs",
+  "softwareHelp": "https://anulum.github.io/probantia-laboratory-bridge/",
   "softwareRequirements": [],
   "url": "https://github.com/anulum/probantia-laboratory-bridge",
   "version": "0.0.2"
