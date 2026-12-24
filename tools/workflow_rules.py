@@ -14,7 +14,7 @@ from pathlib import Path
 
 from check_repository_metadata import LIFECYCLE, SCOPE
 
-PROVENANCE_SHA256 = "b6e2005c455ed49c0ab3e91fee35773b3fc07af74b7456e082ca30c030dc5456"
+PROVENANCE_SHA256 = "ef01552570d16f54a91e206e42d78029de1aa4b691496f89e8bd48e80905bc7c"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -531,66 +531,24 @@ MANIFEST_COMMAND = (
     "sha256sum --check --strict ../manifest/SHA256SUMS\n"
     'test "$(find . -mindepth 1 | wc -l)" -eq "$(wc -l < ../manifest/SHA256SUMS)"'
 )
+#: The release build at the commit that introduced its present form. A change of ``release-build.yml`` lands first and
+#: this pin follows it; `make release-tag` refuses a release whose own file differs from the pinned one.
+RELEASE_BUILD = (
+    "anulum/probantia-laboratory-bridge/.github/workflows/release-build.yml"
+    "@a531f6fbe1c13152b756a1757e716f1cb9731ad2"
+)
 PACKAGE_JOBS: dict[str, dict[str, object]] = {
-    "build": {
-        "name": "Build the release artefacts",
-        "runs-on": "ubuntu-24.04",
-        "timeout-minutes": 20,
-        "permissions": {"contents": "read"},
-        "outputs": {"dist-id": _expression("steps.dist-upload.outputs.artifact-id")},
-        "env": {
-            "CI_JOB_CLASS": "release-build",
-            "CI_SOURCE_SCOPE": "maintained-python-and-repository",
-        },
-        "steps": [
-            HARDEN_AUDIT_STEP,
-            {
-                "name": "Read the exact tagged source",
-                "uses": CHECKOUT,
-                "with": {
-                    "ref": _expression("github.ref"),
-                    "persist-credentials": False,
-                    "fetch-depth": 0,
-                },
-            },
-            _SETUP_STEPS[1],
-            {
-                "name": "Select the verified uv release",
-                "uses": SETUP_UV,
-                "with": {**SETUP_UV_INPUTS, "enable-cache": False},
-            },
-            _SETUP_STEPS[3],
-            {
-                "name": "Require the tag to be the checked-out release on main",
-                "run": "make release-tag",
-                "env": {
-                    "RELEASE_TAG": _expression("github.event.release.tag_name || inputs.tag"),
-                    "RELEASE_REF": _expression("github.ref"),
-                },
-            },
-            {"name": "Build the reproducible artefacts and their manifest", "run": "make dist"},
-            {
-                "id": "dist-upload",
-                "name": "Hand the artefacts and manifest to the publish job",
-                "uses": UPLOAD_ARTIFACT,
-                "with": {
-                    "name": "release-dist-" + _RUN,
-                    "path": (
-                        ".tool-cache/release/dist/\n.tool-cache/release/manifest/\n"
-                        ".tool-cache/release/assets/"
-                    ),
-                    "if-no-files-found": "error",
-                    "retention-days": 30,
-                    "include-hidden-files": True,
-                },
-            },
-        ],
+    "release": {
+        "name": "Build, rebuild and sign",
+        "permissions": {"attestations": "write", "contents": "read", "id-token": "write"},
+        "uses": RELEASE_BUILD,
+        "with": {"tag": _expression("github.event.release.tag_name || inputs.tag")},
     },
     "publish": {
         "name": "Publish to PyPI",
         "runs-on": "ubuntu-24.04",
         "timeout-minutes": 15,
-        "needs": ["build"],
+        "needs": ["release"],
         "environment": "pypi",
         "permissions": {"contents": "read", "id-token": "write"},
         "env": {"CI_JOB_CLASS": "package-publication", "CI_SOURCE_SCOPE": "release-artefacts"},
@@ -600,7 +558,7 @@ PACKAGE_JOBS: dict[str, dict[str, object]] = {
                 "name": "Receive the built artefacts",
                 "uses": DOWNLOAD_ARTIFACT,
                 "with": {
-                    "artifact-ids": _expression("needs.build.outputs.dist-id"),
+                    "artifact-ids": _expression("needs.release.outputs.dist-id"),
                     "path": ".tool-cache/release",
                     "merge-multiple": True,
                     "digest-mismatch": "error",
@@ -797,8 +755,8 @@ def check_package_workflow(name: str, value: dict[object, object]) -> list[Workf
 def check_package_jobs(name: str, jobs: dict[str, object]) -> list[WorkflowIssue]:
     """Hold the package publication jobs to their exact contracts.
 
-    The build job carries no identity token. Only the publish job holds ``id-token: write``, runs in
-    the ``pypi`` environment and uploads exactly the manifest-verified files.
+    The release job only calls the release build at its pinned commit. The publish job runs in the
+    ``pypi`` environment and uploads exactly the manifest-verified files.
 
     Parameters
     ----------

@@ -5838,7 +5838,7 @@
       "zizmor"
     ],
     "file_sha256": {
-      ".github/dependabot.yml": "bc08119f28fa5a37ec8e3bd90339e18c826870d2977a8384599fe5f19fb92e54",
+      ".github/dependabot.yml": "34ef09c16a3ae7cf13886dd959f02ff014affc1de5c9347f9eabbab44891166e",
       ".github/workflows/ci.yml": "015c0d012a24836855b7c455b74d476e7d7ce9221110b6c8057ae70c450a73ba",
       ".github/workflows/codeql.yml": "6f14c073052231850d64a640a4f47d7734283bfa153d0628d49ea251d1b40b9e",
       ".github/workflows/docs.yml": "c3ed9bd560616a336005de3526a3219ea657504918bcad0a0beff9e15ed18e9a",
@@ -5847,7 +5847,7 @@
       ".github/workflows/scorecard.yml": "8c848981f222e2cb317968fd98aabc3abb1164d2d3d79c21a8159ab11714de83",
       ".github/workflows/security-audit.yml": "c37712a4602c5e1caac578c47aa927b6b888974b7746ec986d8e7ccc398f46ee",
       ".pre-commit-config.yaml": "6e0e98875997a7a9f497436fc119a931e02c5886769782ba6f6f8e0fec7aea90",
-      "Makefile": "f95593b22fbce8057893692a12fa720a95a036dbd8b131e08bf2d91cd1af81f7",
+      "Makefile": "bb098dc42bbb565348177567a4e4733ced871140453ae391dc4d576382ed9419",
       "native-tool-provenance.json": "6819a5c621a83966ed677d8ffd901d3e5dee93b6d54c0b1e266f6f66ecb693c4",
       "pyproject.toml": "abc21501adc52e7d8b5de32e4b82e761b44da2d392f28741c1bbafb7ea65615c",
       "requirements-dev.in": "f4b53333e66ec19dd216b8a60cd56058035aaaa25cfca647cb5dc4c5bef92a51",
@@ -5858,7 +5858,7 @@
       "requirements-fuzz.txt": "a0ac21991184b1ce0aa59e85a5f018b000828f38bfe231789af60979ebef8a29",
       "requirements-rejection.in": "7be4415069eb7f4e74a432426cea04c57d216f73c417d9c2d980542a0fa9862a",
       "requirements-rejection.txt": "17f80de2e2015be2780d8d6cfd6f4fe7167576db230a785a12aab208a98f1d7d",
-      "workflow-provenance.json": "b6e2005c455ed49c0ab3e91fee35773b3fc07af74b7456e082ca30c030dc5456"
+      "workflow-provenance.json": "ef01552570d16f54a91e206e42d78029de1aa4b691496f89e8bd48e80905bc7c"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
