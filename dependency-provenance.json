@@ -5858,7 +5858,7 @@
       "requirements-fuzz.txt": "a0ac21991184b1ce0aa59e85a5f018b000828f38bfe231789af60979ebef8a29",
       "requirements-rejection.in": "7be4415069eb7f4e74a432426cea04c57d216f73c417d9c2d980542a0fa9862a",
       "requirements-rejection.txt": "17f80de2e2015be2780d8d6cfd6f4fe7167576db230a785a12aab208a98f1d7d",
-      "workflow-provenance.json": "9dc6ca874900754f7647a090bfbdc7e2a6a53f757886dce29e9703a53612769b"
+      "workflow-provenance.json": "d8893f2335c4e63f2d5b034b9c776d63caf283a05b9dd22406170840eaef7e38"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
