@@ -59,7 +59,7 @@ There is no request, receive or actuate command, no registered record format, an
 | Unavailability record | A typed absence naming the expected observation and the reason |
 | Action boundary | The surfaces this bridge may never actuate, and the person-in-role who may |
 
-**Static imports:** only Probantia Admission. A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
+**Static imports allowed by the design, none of them made yet:** only Probantia Admission. A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
 
 **Records read without importing their code:**
 
@@ -68,7 +68,7 @@ There is no request, receive or actuate command, no registered record format, an
 | Partner facilities | observation manifests, measured quantities, calibration references and receipts, read-only |
 | Autonomy envelopes of hardware projects | the surfaces that require a person in role |
 
-**Downstream:** Probantia sends it requests and receives its manifests as data.
+**Planned downstream:** Probantia sends it requests and receives its manifests as data.
 
 **Explicit non-claims and operating boundaries:**
 
@@ -104,7 +104,7 @@ The [documentation](https://anulum.github.io/probantia-laboratory-bridge/) has a
 
 **Not claimed:**
 
-- a hosted service or released package;
+- a hosted service or a package on PyPI;
 - a laboratory connection, a received observation or any physical action.
 
 ## Licence
