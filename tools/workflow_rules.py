@@ -595,7 +595,7 @@ MANIFEST_COMMAND = (
 #: this pin follows it; `make release-tag` refuses a release whose own file differs from the pinned one.
 RELEASE_BUILD = (
     "anulum/probantia-laboratory-bridge/.github/workflows/release-build.yml"
-    "@a531f6fbe1c13152b756a1757e716f1cb9731ad2"
+    "@572b6160f4d1f42dcd499a640e21e960b007b009"
 )
 PACKAGE_JOBS: dict[str, dict[str, object]] = {
     "release": {
