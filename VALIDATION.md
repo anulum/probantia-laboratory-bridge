@@ -44,6 +44,8 @@ The Python repository controls and their dedicated tests are enrolled in:
 - **Laboratories.** A manifest is evidence only with its calibration references and the facility's receipt.
 - **Workflows.** A static workflow policy check is not hosted execution.
 
+**Proved statements.** Nine statements about the canonical form, integers, exit codes and the packaged descriptor are proved with Lean, and the tests compare the package with the proved functions on 261 cases. The page `docs/proofs.md` names each statement and what stays outside.
+
 **The maintained repository controls do not establish:**
 
 - domain correctness;
