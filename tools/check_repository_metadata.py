@@ -34,7 +34,7 @@ LIFECYCLES = ("public_repository", "release_or_deployment")
 LIFECYCLE = "release_or_deployment"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/probantia-laboratory-bridge"
-LOCK_SHA256 = "021bbbd13398319b036d317996658936979eed8f1180ef2e91a3e7fd90bd0d19"
+LOCK_SHA256 = "957c9c7988d1439b6f3f0ed0820dd7df5394d48a9a3b0a40edd4208a4dc19687"
 MAX_INPUT_BYTES = 1_048_576
 
 
