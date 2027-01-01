@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # PROBANTIA-LABORATORY-BRIDGE — development dependency alignment
@@ -23,7 +23,7 @@ from typing import TextIO, TypedDict, cast
 from bootstrap_native_tools import bootstrap_native_tools
 from process_exit import run_main
 
-PROVENANCE_SHA256 = "75aa55321c2bb849917749b69a533ff813661f7d05b62511d70321fe3001beff"
+PROVENANCE_SHA256 = "6e4b00e6a285f3f73487a668a31609cf71b308c405203a306840af36c0a4670e"
 MAX_INPUT_BYTES = 2_097_152
 
 
